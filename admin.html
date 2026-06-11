@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Doctalk</h2>
+    <a href="admin.html">Dashboard</a>
+    <a href="chatbot.html">RAG Chatbot</a>
+    <a href="login.html">Logout</a>
+  </div>
+
+  <main>
+    <h1>Admin Dashboard</h1>
+
+    <div class="cards">
+      <div class="card"><h3>Total Patients</h3><p>1,248</p></div>
+      <div class="card"><h3>Doctors</h3><p>42</p></div>
+      <div class="card"><h3>Appointments</h3><p>318</p></div>
+      <div class="card"><h3>Pending Consultations</h3><p>27</p></div>
+    </div>
+
+    <section class="panel">
+      <h2>Recent Appointments</h2>
+      <table>
+        <tr>
+          <th>Patient</th>
+          <th>Doctor</th>
+          <th>Issue</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>Arun Kumar</td>
+          <td>Dr. Priya</td>
+          <td>Fever</td>
+          <td><span class="status active">Confirmed</span></td>
+        </tr>
+        <tr>
+          <td>Meena</td>
+          <td>Dr. Raj</td>
+          <td>Skin Allergy</td>
+          <td><span class="status pending">Pending</span></td>
+        </tr>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

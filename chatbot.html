@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RAG Chatbot - Doctalk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Doctalk AI</h2>
+    <a href="patient.html">Patient</a>
+    <a href="doctor.html">Doctor</a>
+    <a href="admin.html">Admin</a>
+    <a href="login.html">Logout</a>
+  </div>
+
+  <main>
+    <h1>RAG Health Assistant</h1>
+
+    <div class="chat-container">
+      <div class="chat-box" id="chatBox">
+        <div class="bot-msg">
+          Hello! I can help with health guidance using verified medical data sources.
+        </div>
+      </div>
+
+      <div class="chat-input">
+        <input id="userInput" placeholder="Ask about symptoms, precautions, medicines...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Retrieved Sources</h2>
+      <div class="source-card">
+        <h3>Kaggle Medical Dataset</h3>
+        <p>Source used for symptom-disease mapping and health precautions.</p>
+      </div>
+      <div class="source-card">
+        <h3>Patient Medical Records</h3>
+        <p>Used only with patient consent to improve personalized response.</p>
+      </div>
+    </section>
+
+    <p class="warning">
+      ⚠️ This chatbot gives guidance only. For emergency symptoms, consult a doctor immediately.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

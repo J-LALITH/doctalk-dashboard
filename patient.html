@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Patient Panel</h2>
+    <a href="patient.html">Dashboard</a>
+    <a href="chatbot.html">Health Chatbot</a>
+    <a href="login.html">Logout</a>
+  </div>
+
+  <main>
+    <h1>Welcome, Patient</h1>
+
+    <div class="cards">
+      <div class="card"><h3>Upcoming Appointment</h3><p>15 June, 10:30 AM</p></div>
+      <div class="card"><h3>Prescriptions</h3><p>5 Saved</p></div>
+      <div class="card"><h3>Health Tips</h3><p>Stay hydrated, sleep well</p></div>
+    </div>
+
+    <section class="panel">
+      <h2>Book Appointment</h2>
+
+      <input placeholder="Your Name">
+      <input placeholder="Age">
+      <select>
+        <option>General Physician</option>
+        <option>Dermatologist</option>
+        <option>Cardiologist</option>
+        <option>ENT Specialist</option>
+      </select>
+      <textarea placeholder="Describe your symptoms"></textarea>
+
+      <button>Book Now</button>
+    </section>
+
+    <section class="panel">
+      <h2>Medical Records</h2>
+      <p><b>Blood Group:</b> O+</p>
+      <p><b>Allergies:</b> Dust allergy</p>
+      <p><b>Past Diseases:</b> Dengue, 2022</p>
+      <p><b>Current Medicines:</b> None</p>
+    </section>
+  </main>
+</body>
+</html>
